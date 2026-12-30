@@ -1,0 +1,160 @@
+BOTTLENECKS AND RECOMMENDATIONS
+
+CDACL-003 — SUPPLY CHAIN ANALYSIS
+
+
+1. INVENTORY BOTTLENECK
+
+Finding:
+27 SKUs have stock levels of 20 or below.
+
+Evidence:
+• SKU9 – 980 products sold, stock level 14
+• SKU36 – 963 products sold, stock level 18
+• SKU78 – 946 products sold, stock level 5
+• SKU47 – 910 products sold, stock level 4
+• SKU4 – 871 products sold, stock level 5
+
+Impact:
+High-demand products with low stock levels may face stock shortages.
+
+Recommendation:
+Monitor low-stock SKUs regularly and set minimum stock-level thresholds. Prioritize replenishment for products with high sales and low inventory.
+
+
+2. INSPECTION AND QUALITY BOTTLENECK
+
+Finding:
+Inspection results show:
+• Pending – 41%
+• Fail – 36%
+• Pass – 23%
+
+The overall average defect rate is 2.28%.
+
+Impact:
+A large proportion of products are either pending inspection or have failed inspection, which can create quality-control delays.
+
+Recommendation:
+Reduce the pending inspection backlog by completing inspections within defined timelines. Review failed products to identify recurring quality issues and take corrective action.
+
+
+3. SUPPLIER QUALITY VARIATION
+
+Finding:
+Average defect rates by supplier are:
+
+• Supplier 5 – 2.67%
+• Supplier 3 – 2.47%
+• Supplier 2 – 2.36%
+• Supplier 4 – 2.34%
+• Supplier 1 – 1.80%
+
+Supplier 5 has the highest average defect rate in the dataset.
+
+Impact:
+Variation in supplier defect rates can affect product quality and consistency.
+
+Recommendation:
+Monitor supplier-level defect rates regularly. Investigate suppliers with consistently higher defect rates and establish corrective action plans where required.
+
+
+4. LEAD TIME BOTTLENECK
+
+Finding:
+Average lead time by supplier is:
+
+• Supplier 3 – 20.13 days
+• Supplier 2 – 18.55 days
+• Supplier 5 – 18.06 days
+• Supplier 4 – 15.22 days
+• Supplier 1 – 14.78 days
+
+Supplier 3 has the highest average lead time.
+
+Impact:
+Longer lead times may affect inventory replenishment and delivery planning.
+
+Recommendation:
+Monitor supplier lead times regularly and identify the causes of longer delivery cycles. Set lead-time targets and track actual performance against them.
+
+
+5. ROUTE COST BOTTLENECK
+
+Finding:
+Average cost by route is:
+
+• Route B – 595.66
+• Route C – 500.47
+• Route A – 485.48
+
+Route B has the highest average cost.
+
+Impact:
+Higher route costs can increase overall supply chain expenses.
+
+Recommendation:
+Review the cost components associated with Route B, including transportation mode, shipping cost and shipment frequency. Evaluate alternative routes where operationally feasible.
+
+
+6. TRANSPORTATION COST VARIATION
+
+Finding:
+Average cost by transportation mode is:
+
+• Air – 561.71
+• Road – 553.39
+• Rail – 541.75
+• Sea – 417.82
+
+There is noticeable variation in transportation costs across modes.
+
+Impact:
+The choice of transportation mode can affect supply chain costs and delivery requirements.
+
+Recommendation:
+Compare transportation modes based on cost, shipping time and business requirements before selecting the mode for different shipments.
+
+
+7. LOCATION-BASED QUALITY VARIATION
+
+Finding:
+Average defect rates by location are:
+
+• Chennai – 2.64%
+• Kolkata – 2.29%
+• Delhi – 2.23%
+• Mumbai – 2.12%
+• Bangalore – 2.09%
+
+Chennai has the highest average defect rate among the locations.
+
+Impact:
+Higher defect rates at a location may indicate areas requiring additional quality monitoring.
+
+Recommendation:
+Review inspection and manufacturing processes at locations with higher defect rates. Use location-level quality monitoring to identify recurring operational issues.
+
+
+OVERALL RECOMMENDATIONS
+
+1. Monitor low-stock products and prioritize replenishment for high-demand SKUs.
+
+2. Reduce pending inspections through timely quality checks.
+
+3. Investigate repeated quality failures and higher defect rates at supplier and location levels.
+
+4. Monitor supplier lead times and identify causes of longer delivery cycles.
+
+5. Review high-cost routes and transportation modes to identify cost-control opportunities.
+
+6. Use supplier, product, route and location-level dashboards for regular supply chain monitoring.
+
+7. Track revenue, inventory, quality, lead time and transportation metrics together for better supply chain visibility.
+
+
+CONCLUSION
+
+The supply chain analysis identifies key areas related to inventory availability, product quality, supplier performance, lead time and transportation costs.
+
+The Power BI dashboards provide a consolidated view of these areas and support regular monitoring of supply chain performance and operational bottlenecks.
